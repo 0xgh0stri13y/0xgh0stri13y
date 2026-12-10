@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3d0a12,100:ff1f3d&height=220&section=header&text=0xgh0stri13y&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=you%20won't%20see%20me%20coming%20%E2%80%94%20but%20your%20logs%20will&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3d0a12,100:ff1f3d&height=220&section=header&text=0xgh0stri13y&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=you%20won't%20see%20me%20coming%20%E2%80%94%20but%20your%20logs%20will&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="0xgh0stri13y"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/0xgh0stri13y">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ff1f3d&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+Ghost+Riley+%F0%9F%91%BB;Offensive+security+%C2%B7+India+%F0%9F%87%AE%F0%9F%87%B3;CVE-2026-109519+%E2%86%92+unauth+path+traversal%2C+CVSS+8.3;Red+team+mindset.+Exploit-first+thinking.;Break+it.+Prove+it.+Report+it." alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ff1f3d&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+Ghost+Riley+%F0%9F%91%BB;Offensive+security+%C2%B7+India+%F0%9F%87%AE%F0%9F%87%B3;CVE-2026-109519+%E2%86%92+unauth+path+traversal%2C+CVSS+3.1%3A+8.3;Red+team+mindset.+Exploit-first+thinking.;Break+it.+Prove+it.+Report+it." alt="Ghost Riley, penetration tester and security researcher based in India"/>
   </a>
 </p>
 
@@ -36,7 +36,7 @@ mindset:    "Chasing bugs beyond the obvious."
 
 what_i_do:
   - Penetration testing & offensive assessments
-  - Vulnerability research (1 assigned CVE, CVSS 8.3)
+  - Vulnerability research (CVE-2026-109519, CVSS 3.1 score 8.3)
   - Offensive tooling: CSRF + CRLF injection exploitation, ESP32 attack kits
   - CTFs
 
@@ -54,7 +54,7 @@ current_focus:
 
 </td>
 <td width="42%" align="center" valign="middle">
-  <img src="assets/ghost.svg" width="100%" alt="ghost"/>
+  <img src="assets/ghost.svg" width="100%" alt="Ghost Riley artwork"/>
 </td>
 </tr>
 </table>
@@ -64,14 +64,8 @@ current_focus:
 
 ### 🧪 `ls ~/projects --featured`
 
-<p align="center">
-  <a href="https://github.com/0xgh0stri13y/Clean-Your-Mobile"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=Clean-Your-Mobile&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="Clean-Your-Mobile"/></a>
-  <a href="https://github.com/0xgh0stri13y/Marauder-Web-UI"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=Marauder-Web-UI&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="Marauder-Web-UI"/></a>
-  <a href="https://github.com/0xgh0stri13y/Gh0st_CSRF"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=Gh0st_CSRF&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="Gh0st_CSRF"/></a>
-  <a href="https://github.com/0xgh0stri13y/FROST"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=FROST&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="FROST"/></a>
-  <a href="https://github.com/0xgh0stri13y/Null-Loader"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=Null-Loader&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="Null-Loader"/></a>
-  <a href="https://github.com/0xgh0stri13y/CVE-2026-109519"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=0xgh0stri13y&repo=CVE-2026-109519&theme=dark&text_color=c9d1d9&bg_color=0d1117&title_color=ff1f3d&icon_color=ff1f3d&border_color=6f1f2a" width="49%" alt="CVE-2026-109519"/></a>
-</p>
+- [Clean-Your-Mobile](https://github.com/0xgh0stri13y/Clean-Your-Mobile) — Android privacy and debloating without root.
+- [Browse my GitHub repositories](https://github.com/0xgh0stri13y?tab=repositories)
 
 <!-- ═══════════════════════════  ARSENAL  ═══════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff1f3d,100:0d1117&height=3" width="100%" alt=""/>
@@ -80,18 +74,18 @@ current_focus:
 
 <p align="center">
   <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,js,php,bash,html,css&theme=dark" alt="languages"/>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,js,php,bash,html,css&theme=dark" alt="Python, C, C++, C#, Java, JavaScript, PHP, Bash, HTML, CSS"/>
 </p>
 <p align="center">
   <b>Platforms & Tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,kali,arch,androidstudio,mysql,sqlite,git,docker,vscode,eclipse&theme=dark" alt="tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,kali,arch,androidstudio,mysql,sqlite,git,docker,vscode,eclipse&theme=dark" alt="Linux, Kali Linux, Arch Linux, Android Studio, MySQL, SQLite, Git, Docker, VS Code, Eclipse"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633"/>
-  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=ff1f3d"/>
-  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=3ce2ff"/>
-  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
-  <img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=E7352C"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=ff1f3d" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=3ce2ff" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32"/>
 </p>
 
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
@@ -104,10 +98,7 @@ current_focus:
   <img src="https://img.shields.io/github/followers/0xgh0stri13y?style=for-the-badge&color=ff1f3d&labelColor=0d1117&logo=github&label=FOLLOWERS" alt="followers"/>
 </p>
 <p align="center">
-  <img src="https://ghchart.rshah.org/ff1f3d/0xgh0stri13y" width="90%" alt="contributions"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.vercel.app/?user=0xgh0stri13y&theme=dark&background=0d1117&ring=ff1f3d&fire=ff1f3d&currStreakLabel=ff1f3d&sideLabels=ff1f3d&currStreakNum=ffffff&sideNums=ffffff&dates=6b7a8c&border=6f1f2a" width="70%"/>
+  <img src="https://ghchart.rshah.org/ff1f3d/0xgh0stri13y" width="90%" alt="GitHub contribution calendar"/>
 </p>
 
 <!-- Contribution snake: generated by .github/workflows/snake.yml -->
@@ -124,5 +115,5 @@ current_focus:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1f3d,50:3d0a12,100:0d1117&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1f3d,50:3d0a12,100:0d1117&height=120&section=footer" width="100%" alt=""/>
 </p>
