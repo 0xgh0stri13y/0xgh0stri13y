@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3d0a12,100:ff1f3d&height=220&section=header&text=0xgh0stri13y&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=you%20won't%20see%20me%20coming%20%E2%80%94%20but%20your%20logs%20will&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="0xgh0stri13y"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3d0a12,100:ff1f3d&height=280&section=header&text=0xgh0stri13y&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=you%20won't%20see%20me%20coming%20%E2%80%94%20but%20your%20logs%20will&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="0xgh0stri13y"/>
 </p>
 
 <p align="center">
@@ -16,14 +16,12 @@
   <a href="https://x.com/Gh0st_Ri13y"><img src="https://img.shields.io/badge/@Gh0st__Ri13y-0d1117?style=for-the-badge&logo=x&logoColor=ff1f3d" alt="X"/></a>
 </p>
 
-<br/>
+<p align="center">
+  <img src="assets/ghost.svg" width="640" alt="Animated Ghost Riley artwork"/>
+</p>
 
 <!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff1f3d,100:0d1117&height=3" width="100%" alt=""/>
-
-<table>
-<tr>
-<td width="58%" valign="top">
 
 ### 👻 `cat about_me.md`
 
@@ -52,20 +50,17 @@ current_focus:
   - Clean-Your-Mobile: gutting Android telemetry, no root
 ```
 
-</td>
-<td width="42%" align="center" valign="middle">
-  <img src="assets/ghost.svg" width="100%" alt="Ghost Riley artwork"/>
-</td>
-</tr>
-</table>
-
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff1f3d,100:0d1117&height=3" width="100%" alt=""/>
 
 ### 🧪 `ls ~/projects --featured`
 
-- [Clean-Your-Mobile](https://github.com/0xgh0stri13y/Clean-Your-Mobile) — Android privacy and debloating without root.
-- [Browse my GitHub repositories](https://github.com/0xgh0stri13y?tab=repositories)
+<p align="center">
+  <a href="https://github.com/0xgh0stri13y/Clean-Your-Mobile"><img src="assets/projects/clean-your-mobile.svg" width="360" alt="Clean-Your-Mobile — Android privacy and debloating without root"/></a>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109519"><img src="assets/projects/cve-2026-109519.svg" width="360" alt="CVE-2026-109519 — YouTransfer vulnerability disclosure on NVD"/></a>
+</p>
+
+[Browse my GitHub repositories](https://github.com/0xgh0stri13y?tab=repositories)
 
 <!-- ═══════════════════════════  ARSENAL  ═══════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff1f3d,100:0d1117&height=3" width="100%" alt=""/>

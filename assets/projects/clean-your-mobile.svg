@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="116" viewBox="0 0 360 116" role="img" aria-labelledby="title desc">
+  <title id="title">Clean-Your-Mobile</title>
+  <desc id="desc">Android privacy and debloating without root</desc>
+  <rect x="1" y="1" width="358" height="114" rx="8" fill="#0d1117" stroke="#6f1f2a" stroke-width="2"/>
+  <rect x="17" y="17" width="31" height="31" rx="6" fill="#2b121b"/>
+  <g fill="none" stroke="#ff1f3d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="27.5" y="23.5" width="10" height="18" rx="2"/>
+    <path d="M31.5 38.5h2"/>
+    <path d="M331 26h8v8m0-8-10 10"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="59" y="39" fill="#ff4d65" font-size="22" font-weight="700">Clean-Your-Mobile</text>
+    <text x="18" y="74" fill="#c9d1d9" font-size="17">Android privacy and debloating</text>
+    <text x="18" y="96" fill="#c9d1d9" font-size="17">without root.</text>
+  </g>
+</svg>
